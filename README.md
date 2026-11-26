@@ -4,9 +4,9 @@ App para pasajeros de la ruta **Centro – Puente Alto**: muestra dónde viene e
 
 **Página de descarga e instrucciones:** https://app-ruta-557b1e.web.app/mibus/
 
-Los archivos de instalación (APK) están en la sección [Releases](../../releases/latest):
+Archivos de instalación (APK):
 
-- `MiBus.apk`: teléfonos Android modernos (la mayoría).
-- `MiBus-antiguos.apk`: teléfonos Android anteriores a 2017.
+- [MiBus.apk](apk/MiBus.apk): teléfonos Android modernos (la mayoría).
+- [MiBus-antiguos.apk](apk/MiBus-antiguos.apk): teléfonos Android anteriores a 2017.
 
 Versión de prueba, todavía no publicada en Play Store.
